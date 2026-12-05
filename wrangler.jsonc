@@ -1,0 +1,13 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "student-personal-data",
+	"main": "src/worker.js",
+	"compatibility_date": "2026-12-05",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "student-personal-data-db",
+			"database_id": "e81cdaff-d53c-4c50-b5ef-5c54e9c53cd9"
+		}
+	]
+}
