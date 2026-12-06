@@ -1,31 +1,39 @@
-# Tugas-Akhir-Pemrograman-Web-Student-Personal-Data
-Aplikasi Pengelolaan Data Mahasiswa
+
+# Tugas Akhir Semester 3
+## Aplikasi Pengelolaan Data Mahasiswa
+
 Repository tugas akhir praktikum Pemrograman Web untuk mengembangkan aplikasi pengelolaan data mahasiswa.
 
-Progress 1 – Persiapan dan Struktur Proyek
-Tujuan: Menyiapkan kebutuhan awal dan konfigurasi proyek sebelum proses pengembangan aplikasi.
+---
 
-Teknologi yang Digunakan
-•	Code Editor: Visual Studio Code
-•	Runtime: Node.js
-•	Package Manager: NPM
-•	Backend: Cloudflare Workers
-•	Database: Cloudflare D1
-•	Version Control: Git dan GitHub
+## Progress 1 – Persiapan dan Struktur Proyek
 
-Persiapan Proyek
-Beberapa file konfigurasi yang disiapkan:
+Tahap awal pengerjaan proyek yang berfokus pada persiapan kebutuhan dan konfigurasi sebelum pengembangan aplikasi.
 
-•	"package.json" – Mengatur informasi dan kebutuhan proyek.
-•	"package-lock.json" – Mengunci versi dependensi.
-•	"wrangler.jsonc" – Mengatur konfigurasi Cloudflare.
-•	".gitignore" – Mengabaikan file yang tidak perlu diunggah ke GitHub.
+### Tujuan
+Menyiapkan struktur awal proyek, konfigurasi, serta repository GitHub sebagai tempat penyimpanan perkembangan aplikasi.
 
-Hasil Pengerjaan
-•	Membuat repository GitHub.
-•	Menyiapkan file konfigurasi proyek.
-•	Menghubungkan folder lokal dengan GitHub.
-•	Berhasil melakukan commit dan push Progress 1.
+### Teknologi yang Digunakan
+- **Code Editor:** Visual Studio Code
+- **Runtime:** Node.js
+- **Package Manager:** NPM
+- **Backend Platform:** Cloudflare Workers
+- **Database:** Cloudflare D1
+- **Version Control:** Git dan GitHub
 
-Kesimpulan
-Persiapan awal dan konfigurasi proyek berhasil diselesaikan. Selanjutnya, pengembangan dilanjutkan ke Progress 2, yaitu pembuatan tampilan dan fitur aplikasi.
+### Persiapan File Konfigurasi
+- `package.json` – Mengatur informasi dan kebutuhan proyek.
+- `package-lock.json` – Mengunci versi dependensi proyek.
+- `wrangler.jsonc` – Mengatur konfigurasi Cloudflare Workers dan D1.
+- `.gitignore` – Mengabaikan file yang tidak perlu diunggah ke GitHub.
+
+### Hasil Pengerjaan
+- Membuat repository GitHub.
+- Menyiapkan file konfigurasi proyek.
+- Menghubungkan proyek lokal dengan GitHub.
+- Berhasil melakukan commit dan push Progress 1.
+
+### Kesimpulan
+Persiapan awal dan konfigurasi proyek berhasil diselesaikan. Selanjutnya, pengerjaan dilanjutkan ke **Progress 2 – Tampilan dan Fitur Aplikasi**.
+
+---
