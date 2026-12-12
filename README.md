@@ -37,3 +37,29 @@ Menyiapkan struktur awal proyek, konfigurasi, serta repository GitHub sebagai te
 Persiapan awal dan konfigurasi proyek berhasil diselesaikan. Selanjutnya, pengerjaan dilanjutkan ke **Progress 2 – Tampilan dan Fitur Aplikasi**.
 
 ---
+
+## Progress 2 – Pengembangan Frontend Vue.js
+
+Tahap pengembangan antarmuka aplikasi menggunakan Vue.js dan Vite.
+
+### Tujuan
+Mengembangkan tampilan aplikasi pengelolaan data mahasiswa agar dapat digunakan oleh dua jenis pengguna, yaitu Mahasiswa dan Dosen.
+
+### Teknologi yang Digunakan
+- Vue.js: Framework frontend.
+- Vite: Development server dan build frontend.
+- Visual Studio Code: Code editor.
+- GitHub: Penyimpanan dan pengelolaan versi proyek.
+
+### Fitur yang Dikembangkan
+- Halaman login dengan pilihan role Mahasiswa dan Dosen.
+- Dashboard Mahasiswa dengan formulir data pribadi dan akademik.
+- Dashboard Dosen untuk melihat daftar mahasiswa.
+- Pencarian mahasiswa berdasarkan nama dan NIM.
+- Fitur edit dan hapus data mahasiswa.
+
+### Pengujian
+Frontend berhasil dijalankan menggunakan Vite dan proses build berhasil tanpa error.
+
+### Hasil
+Pengembangan frontend Vue.js berhasil diselesaikan dan diunggah ke GitHub sebagai Progress 2.
