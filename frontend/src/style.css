@@ -1,0 +1,446 @@
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FFF5F8;
+    color: #444;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #F4A6C1;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #FFE17A;
+}
+
+.navbar p {
+    color: white;
+    font-size: 14px;
+}
+
+/* LOGIN CONTAINER */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    background: #FFF5F8;
+}
+
+/* LOGIN CARD */
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 38px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(220, 120, 160, 0.15);
+    border-top: 6px solid #F4A6C1;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.login-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.login-card h1 {
+    color: #D65C8B;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.login-card h1 span {
+    color: #FFE17A;
+}
+
+.subtitle,
+.login-subtitle {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* FORM LOGIN LAMA */
+#loginForm {
+    text-align: left;
+}
+
+#loginForm label,
+#studentForm label {
+    display: block;
+    margin-top: 17px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+}
+
+#loginForm input,
+#loginForm select,
+#studentForm input {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #F0D4DF;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    background: #FFFBFD;
+}
+
+#loginForm input:focus,
+#loginForm select:focus,
+#studentForm input:focus {
+    border-color: #E88EAF;
+    box-shadow: 0 0 0 3px rgba(244, 166, 193, 0.18);
+}
+
+/* FORM LOGIN VUE */
+.login-card form {
+    text-align: left;
+}
+
+.login-card .form-group {
+    margin-bottom: 17px;
+}
+
+.login-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+}
+
+.login-card input,
+.login-card select {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #F0D4DF;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    background: #FFFBFD;
+}
+
+.login-card input:focus,
+.login-card select:focus {
+    border-color: #E88EAF;
+    box-shadow: 0 0 0 3px rgba(244, 166, 193, 0.18);
+}
+
+/* BUTTON */
+#loginForm button,
+#studentForm button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 9px;
+    background: #F4A6C1;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#loginForm button:hover,
+#studentForm button:hover {
+    background: #D65C8B;
+    transform: translateY(-2px);
+}
+
+/* BUTTON LOGIN VUE */
+.login-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 9px;
+    background: #F4A6C1;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-card button:hover {
+    background: #D65C8B;
+    transform: translateY(-2px);
+}
+
+/* FOOTER */
+.footer-text {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #999;
+}
+
+.login-note {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #999;
+}
+
+/* FORM DASHBOARD MAHASISWA */
+#studentForm {
+    text-align: left;
+}
+
+/* JUDUL DAN INFORMASI FORM */
+.form-heading {
+    margin: 25px 0;
+    padding: 15px;
+    background: #FFF5F8;
+    border-radius: 12px;
+}
+
+.form-heading h2 {
+    color: #D65C8B;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.form-heading p {
+    color: #888;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* BAGIAN FORM */
+.form-section {
+    margin-bottom: 25px;
+    padding: 18px;
+    background: #FFFBFD;
+    border: 1px solid #F5D5E2;
+    border-radius: 12px;
+}
+
+.form-section h3 {
+    color: #D65C8B;
+    font-size: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #F5D5E2;
+    margin-bottom: 10px;
+}
+
+/* DASHBOARD CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* JUDUL DASHBOARD */
+.container h1,
+.container h2 {
+    color: #D65C8B;
+    margin-bottom: 18px;
+}
+
+/* KARTU DATA MAHASISWA */
+.data-mahasiswa {
+    background: white;
+    border: 1px solid #F5D5E2;
+    border-left: 5px solid #F4A6C1;
+    border-radius: 14px;
+    padding: 20px;
+    margin: 18px 0;
+    box-shadow: 0 5px 15px rgba(220, 120, 160, 0.10);
+    transition: 0.3s;
+}
+
+.data-mahasiswa:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(220, 120, 160, 0.16);
+}
+
+.data-mahasiswa h4 {
+    color: #D65C8B;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.data-mahasiswa p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #666;
+}
+
+/* TOMBOL EDIT DAN HAPUS */
+.data-mahasiswa button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    margin: 12px 6px 0 0;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.data-mahasiswa button:first-of-type {
+    background: #E88EAF;
+}
+
+.data-mahasiswa button:first-of-type:hover {
+    background: #D65C8B;
+}
+
+.data-mahasiswa button:last-of-type {
+    background: #E6B85C;
+}
+
+.data-mahasiswa button:last-of-type:hover {
+    background: #D6A23F;
+}
+
+/* PENCARIAN MAHASISWA */
+#cariMahasiswa {
+    width: 100%;
+    max-width: 450px;
+    padding: 13px;
+    margin: 10px 0 20px;
+    border: 1px solid #F0D4DF;
+    border-radius: 9px;
+    outline: none;
+    background: white;
+    font-size: 14px;
+}
+
+#cariMahasiswa:focus {
+    border-color: #E88EAF;
+    box-shadow: 0 0 0 3px rgba(244, 166, 193, 0.18);
+}
+
+/* DATA KOSONG */
+.empty-data {
+    background: #FFF8DC;
+    padding: 15px;
+    border-radius: 9px;
+    color: #8A7440;
+    margin-top: 15px;
+}
+
+/* DASHBOARD DOSEN */
+.dosen-card {
+    max-width: 750px;
+    text-align: center;
+}
+
+.dashboard-info {
+    background: #FFF5F8;
+    border: 1px solid #F5D5E2;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 25px 0;
+}
+
+.dashboard-info h2 {
+    color: #D65C8B;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.dashboard-info p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.search-section {
+    text-align: left;
+    margin: 25px 0;
+}
+
+.search-section label {
+    display: block;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 9px;
+}
+
+.student-list {
+    margin-top: 25px;
+    text-align: left;
+}
+
+.student-list h2 {
+    color: #D65C8B;
+    font-size: 20px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #F5D5E2;
+}
+
+#daftarMahasiswa {
+    width: 100%;
+}
+
+#daftarMahasiswa > h3 {
+    display: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .login-card {
+        padding: 28px 22px;
+    }
+
+    .login-card h1 {
+        font-size: 22px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .data-mahasiswa {
+        padding: 15px;
+    }
+
+    .data-mahasiswa button {
+        padding: 9px 12px;
+    }
+
+    .dosen-card {
+        padding: 25px 18px;
+    }
+
+    .dashboard-info {
+        padding: 14px;
+    }
+}
