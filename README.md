@@ -63,3 +63,33 @@ Frontend berhasil dijalankan menggunakan Vite dan proses build berhasil tanpa er
 
 ### Hasil
 Pengembangan frontend Vue.js berhasil diselesaikan dan diunggah ke GitHub sebagai Progress 2.
+
+---
+
+## Progress 3 – Pengembangan Backend Hono, Cloudflare Workers, dan D1 Database
+
+Pada Progress 3, dilakukan pengembangan backend untuk mendukung proses pengelolaan data mahasiswa menggunakan Hono, Cloudflare Workers, dan database D1.
+
+### Tujuan
+Mengembangkan backend dan menghubungkannya dengan frontend Vue.js agar data mahasiswa dapat dikelola melalui database.
+
+### Teknologi yang Digunakan
+- Hono
+- Cloudflare Workers
+- Cloudflare D1 Database
+- JavaScript
+- Wrangler
+
+### Fitur yang Dikembangkan
+- API untuk menampilkan data mahasiswa.
+- API untuk menambahkan data mahasiswa.
+- API untuk mengedit data mahasiswa.
+- API untuk menghapus data mahasiswa.
+- Fitur pencarian berdasarkan nama dan NIM.
+- Integrasi frontend Vue.js dengan backend Hono.
+
+### Pengujian
+Pengujian dilakukan secara lokal dengan menjalankan frontend dan backend secara bersamaan. Hasil pengujian menunjukkan bahwa fitur tambah, tampil, edit, hapus, dan pencarian data mahasiswa berhasil dijalankan.
+
+### Hasil
+Backend Hono berhasil terhubung dengan database D1 lokal dan frontend Vue.js. Seluruh fitur utama pengelolaan data mahasiswa berhasil diuji. Selanjutnya, proyek akan dilanjutkan ke tahap integrasi dan deployment ke Cloudflare.
